@@ -1263,6 +1263,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Hizqeel Nizamani](https://github.com/ezekielnizamani)
   - [Hlalele Matshidiso](https://github.com/Tshidycodes)
   - [HlobisileLukhele](https://github.com/Hlobisilelukhele)
+  - [HmdNvd](https://github.com/HmdNvd)
   - [Honey Patel](https://github.com/honeykpatel)
   - [Hrishikesh Tule](https://github.com/Hrishi5111998)
   - [Hrithik Chauhan](https://github.com/Hrithik5)
